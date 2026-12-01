@@ -1,0 +1,10 @@
+# Run: clang-tidy -p <build-dir> engine/src/*.cpp engine/tests/*.cpp engine/bench/*.cpp
+# (configure with CMAKE_EXPORT_COMPILE_COMMANDS, which CMakeLists.txt sets.)
+Checks: >
+  -*,
+  bugprone-*,
+  performance-*,
+  clang-analyzer-*,
+  -bugprone-easily-swappable-parameters
+HeaderFilterRegex: '.*engine[/\\].*'
+WarningsAsErrors: ''

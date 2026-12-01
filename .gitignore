@@ -1,0 +1,16 @@
+build/
+.cache/
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# compiled extension and build by-products written next to the sources
+python/lobmm/*.pyd
+python/lobmm/*.so
+python/lobmm/*.pdb
+python/lobmm/*.lib
+python/lobmm/*.exp
+
+# market data: LOBSTER files are licensed; the synthetic day is regenerated
+data/

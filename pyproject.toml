@@ -1,0 +1,30 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.13", "cmake>=3.31", "ninja>=1.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "lob-market-maker"
+version = "0.2.0"
+description = "A C++ limit order book with a Python market-making layer"
+requires-python = ">=3.12,<3.16"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3"]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.scikit-build]
+cmake.source-dir = "."
+cmake.build-type = "Release"
+wheel.packages = ["python/lobmm"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["tests"]
+python_files = ["*_test.py", "test_*.py"]

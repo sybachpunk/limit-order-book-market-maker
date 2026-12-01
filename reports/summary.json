@@ -1,0 +1,462 @@
+{
+  "generated_by": "python -m lobmm.report",
+  "data": {
+    "source": "synthetic",
+    "message_file": "SYNTH_2026-01-02_34200000_57600000_message_10.csv",
+    "order_book_file": "SYNTH_2026-01-02_34200000_57600000_orderbook_10.csv",
+    "n_messages": 144372,
+    "tick_size": 100,
+    "price_scale": 10000.0,
+    "session_seconds": 23399.953979361002
+  },
+  "validation": {
+    "levels": 5,
+    "matched_messages": 144305,
+    "match_pct": 99.95359210927326,
+    "mismatch_causes": {
+      "liquidity that rested before the file began, deeper than the seeded levels": 68
+    },
+    "first_mismatches": [
+      {
+        "message_index": 73,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 74,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 75,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 76,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 77,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 78,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 79,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 80,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 81,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 82,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 83,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 84,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 85,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 86,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 87,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 88,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 89,
+        "level": 3,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 89,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 998900,
+        "expected_size": 200,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 90,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      },
+      {
+        "message_index": 91,
+        "level": 4,
+        "side": "bid",
+        "expected_price": 999000,
+        "expected_size": 1000,
+        "reconstructed_price": 0,
+        "reconstructed_size": 0,
+        "cause": "liquidity that rested before the file began, deeper than the seeded levels"
+      }
+    ],
+    "python_matches_cpp": true,
+    "seed_levels": 19,
+    "replay_stats": {
+      "messages": 144372,
+      "adds": 64872,
+      "partial_cancels": 4759,
+      "deletes": 29985,
+      "executions": 43879,
+      "hidden_executions": 877,
+      "cross_trades": 0,
+      "halts": 0,
+      "seed_redirects": 42,
+      "unknown_orders": 102,
+      "crossed_adds": 0,
+      "rejected": 0
+    }
+  },
+  "replay": {
+    "levels_recorded": 10,
+    "seconds": 0.04117299999779789,
+    "msgs_per_sec": 3506472.6885998505
+  },
+  "binding": {
+    "messages": 20000,
+    "batch_ns_per_message": 115.78000012377743,
+    "single_call_ns_per_message": 3689.6550000165007,
+    "overhead_ns_per_call": 3573.8749998927233
+  },
+  "bench": {
+    "hardware": "AMD Ryzen 5 PRO 4650U with Radeon Graphics, 12 logical CPUs at 2096 MHz, Windows",
+    "compiler": "MSVC 19.44.35230.0",
+    "build_type": "Release",
+    "cxx_flags": "/DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG",
+    "timer": "rdtsc, calibrated against steady_clock",
+    "ladder": "array",
+    "p50_add_ns": 110.21000348220498,
+    "p99_add_ns": 380.72546657488994,
+    "p999_add_ns": 470.8972876057849,
+    "replay_msgs_per_sec": {
+      "array": 7657142.857142857,
+      "map": 5885835.095137421
+    },
+    "index_ops_per_sec": {
+      "open_addressing": 7244146.174677002,
+      "std_unordered_map": 1592888.888888889
+    },
+    "mean_ns": {
+      "AddLatency": {
+        "array": 121.39226110374932,
+        "map": 127.24000388849578
+      },
+      "CancelLatency": {
+        "array": 39.470310074430195,
+        "map": 59.57359157099738
+      },
+      "MatchLatency": {
+        "array": 129.70553286873718,
+        "map": 159.40434850915668
+      }
+    },
+    "date": "2026-11-30T20:11:32-05:00"
+  },
+  "calibration": {
+    "sigma_price_units_per_session": 6350.089389581386,
+    "kappa": 0.02,
+    "inventory_limit": 2000,
+    "requote_seconds": 1.0,
+    "main_skew_ticks": 4.0,
+    "main_gamma": 4.959870277862837e-09
+  },
+  "strategies": {
+    "fixed_spread": {
+      "net_pnl": 1609.0,
+      "spread_capture": 4648.0,
+      "inventory_pnl": -3039.0,
+      "adverse_selection": {
+        "1s": 1964.0,
+        "10s": 2045.0,
+        "60s": 2355.0
+      },
+      "max_inventory": 2000,
+      "final_inventory": 1700,
+      "inventory_std": 1046.0602520366137,
+      "n_fills": 8807,
+      "volume": 880700,
+      "quotes_sent": 13711,
+      "identity_residual": 0.0
+    },
+    "avellaneda_stoikov": {
+      "net_pnl": 2789.0,
+      "spread_capture": 3882.5,
+      "inventory_pnl": -1093.5,
+      "adverse_selection": {
+        "1s": 1124.5,
+        "10s": 1116.0,
+        "60s": 999.5
+      },
+      "max_inventory": 1000,
+      "final_inventory": 300,
+      "inventory_std": 135.7905626068073,
+      "n_fills": 5071,
+      "volume": 507100,
+      "quotes_sent": 12248,
+      "identity_residual": 0.0
+    }
+  },
+  "gamma_sweep": [
+    {
+      "skew_ticks": 0.25,
+      "gamma": 3.099918923664273e-10,
+      "net_pnl": 2809.0,
+      "spread_capture": 3929.5,
+      "inventory_pnl": -1120.5,
+      "adverse_selection": {
+        "1s": 1128.5,
+        "10s": 1131.0,
+        "60s": 1015.0
+      },
+      "max_inventory": 1300,
+      "final_inventory": 300,
+      "inventory_std": 160.37280682589292,
+      "n_fills": 5099,
+      "volume": 509900,
+      "quotes_sent": 12221,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 0.5,
+      "gamma": 6.199837847328546e-10,
+      "net_pnl": 2809.0,
+      "spread_capture": 3929.5,
+      "inventory_pnl": -1120.5,
+      "adverse_selection": {
+        "1s": 1128.5,
+        "10s": 1131.0,
+        "60s": 1015.0
+      },
+      "max_inventory": 1300,
+      "final_inventory": 300,
+      "inventory_std": 160.37280682589292,
+      "n_fills": 5099,
+      "volume": 509900,
+      "quotes_sent": 12221,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 1.0,
+      "gamma": 1.2399675694657093e-09,
+      "net_pnl": 2810.0,
+      "spread_capture": 3926.5,
+      "inventory_pnl": -1116.5,
+      "adverse_selection": {
+        "1s": 1127.0,
+        "10s": 1128.5,
+        "60s": 1011.0
+      },
+      "max_inventory": 1200,
+      "final_inventory": 300,
+      "inventory_std": 158.11959496887405,
+      "n_fills": 5097,
+      "volume": 509700,
+      "quotes_sent": 12218,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 2.0,
+      "gamma": 2.4799351389314186e-09,
+      "net_pnl": 2811.0,
+      "spread_capture": 3919.0,
+      "inventory_pnl": -1108.0,
+      "adverse_selection": {
+        "1s": 1123.0,
+        "10s": 1126.0,
+        "60s": 1009.0
+      },
+      "max_inventory": 1100,
+      "final_inventory": 300,
+      "inventory_std": 149.94010806574207,
+      "n_fills": 5089,
+      "volume": 508900,
+      "quotes_sent": 12219,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 4.0,
+      "gamma": 4.959870277862837e-09,
+      "net_pnl": 2789.0,
+      "spread_capture": 3882.5,
+      "inventory_pnl": -1093.5,
+      "adverse_selection": {
+        "1s": 1124.5,
+        "10s": 1116.0,
+        "60s": 999.5
+      },
+      "max_inventory": 1000,
+      "final_inventory": 300,
+      "inventory_std": 135.7905626068073,
+      "n_fills": 5071,
+      "volume": 507100,
+      "quotes_sent": 12248,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 8.0,
+      "gamma": 9.919740555725674e-09,
+      "net_pnl": 2686.0,
+      "spread_capture": 3770.0,
+      "inventory_pnl": -1084.0,
+      "adverse_selection": {
+        "1s": 1124.0,
+        "10s": 1121.5,
+        "60s": 996.0
+      },
+      "max_inventory": 800,
+      "final_inventory": 300,
+      "inventory_std": 119.34363534868645,
+      "n_fills": 5037,
+      "volume": 503700,
+      "quotes_sent": 12340,
+      "identity_residual": 0.0
+    },
+    {
+      "skew_ticks": 16.0,
+      "gamma": 1.983948111145135e-08,
+      "net_pnl": 2428.0,
+      "spread_capture": 3471.5,
+      "inventory_pnl": -1043.5,
+      "adverse_selection": {
+        "1s": 1132.5,
+        "10s": 1091.0,
+        "60s": 994.5
+      },
+      "max_inventory": 700,
+      "final_inventory": 300,
+      "inventory_std": 99.8837713655597,
+      "n_fills": 4951,
+      "volume": 495100,
+      "quotes_sent": 12590,
+      "identity_residual": 0.0
+    }
+  ]
+}
